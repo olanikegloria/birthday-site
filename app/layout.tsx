@@ -8,8 +8,8 @@ const _playfair = Playfair_Display({ subsets: ["latin"], weight: ["400", "500", 
 const _dancing = Dancing_Script({ subsets: ["latin"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: 'Happy Birthday Bestie!',
-  description: 'A special birthday celebration for my amazing best friend',
+  title: 'Happy Birthday Halleluyah!',
+  description: 'A special birthday celebration for my amazing hallie',
   generator: 'olanike',
   icons: {
     icon: [
